@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yılmaz VA — E-Ticaret Operasyon ve Sanal Asistanlık Hizmeti</title>
+  <meta name="description" content="Amazon, Walmart, Etsy, TikTok Shop ve Shopify mağazalarınız için güvenilir, titiz ve tam kapsamlı e-ticaret operasyon ortağınız. Hype yok, saat gibi işleyen operasyon var.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Yılmaz VA — E-Ticaret Operasyon Ortağınız">
+  <meta property="og:description" content="Amazon, Walmart, Etsy, TikTok Shop ve Shopify mağazalarınız için güvenilir, titiz ve tam kapsamlı e-ticaret operasyon ortağınız.">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/logos/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/logos/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/logos/favicon-180.png">
+  <link href="https://fonts.googleapis.com/css2?family=Asimovian&family=Big+Shoulders+Display:wght@600;700;800;900&family=Big+Shoulders+Inline:wght@700;800&family=Faculty+Glyphic&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#heroTrack" class="brand-logo" aria-label="Yılmaz VA Ana Sayfa">
+        <img src="assets/logos/yilmazva-mark-brass.png" alt="" aria-hidden="true" class="logo-mark">
+        <span class="logo-mono">YILMAZ VA</span>
+      </a>
+
+      <!-- Mobile-only nav panel, triggered by the hamburger toggle -->
+      <nav class="nav-menu" id="navMenu">
+        <a href="#heroTrack" class="nav-link">Giriş</a>
+        <a href="#booking" class="nav-link">Benimle Görüş</a>
+        <a href="#about" class="nav-link">Ben Kimim?</a>
+        <a href="#services" class="nav-link">Hizmetler</a>
+        <a href="#faq" class="nav-link">SSS</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Persistent vertical side navigation (desktop only), scroll-spy driven.
+       The brand sits on top of the nav here; the <header> above is hidden on
+       desktop and only reappears at mobile widths for the hamburger menu.
+       "Giriş" has no tracked element — it's the implicit default for the
+       whole hero+trust+problem zone, so it isn't in spySections. -->
+  <nav class="side-nav" id="sideNav" aria-label="Site içi gezinme">
+    <a href="#heroTrack" class="side-nav-brand" aria-label="Yılmaz VA Ana Sayfa">
+      <img src="assets/logos/yilmazva-mark-brass.png" alt="" aria-hidden="true" class="side-nav-brand-mark">
+      <span class="side-nav-brand-text">YILMAZ VA</span>
+    </a>
+
+    <div class="side-nav-group active" data-index="0">
+      <a href="#heroTrack" class="side-nav-link" data-index="0">Giriş</a>
+      <div class="side-nav-sub">
+        <div class="side-nav-sub-inner">
+          <span class="side-nav-rail"></span>
+          <div class="side-nav-sub-list">
+            <button type="button" class="side-nav-sub-link" data-beat="0"><span class="side-nav-sub-num">01</span>Büyüme</button>
+            <button type="button" class="side-nav-sub-link" data-beat="1"><span class="side-nav-sub-num">02</span>Yürütme</button>
+            <button type="button" class="side-nav-sub-link" data-beat="2"><span class="side-nav-sub-num">03</span>İletişim</button>
+            <button type="button" class="side-nav-sub-link" data-beat="3"><span class="side-nav-sub-num">04</span>Çözüm</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-nav-group" data-index="1">
+      <a href="#booking" class="side-nav-link" data-section="booking" data-index="1">Benimle Görüş</a>
+      <div class="side-nav-sub">
+        <div class="side-nav-sub-inner">
+          <span class="side-nav-rail"></span>
+          <div class="side-nav-sub-list">
+            <a href="#bookingForm" class="side-nav-sub-link"><span class="side-nav-sub-num">01</span>Görüşme Ayarla</a>
+            <a href="#bookingWhy" class="side-nav-sub-link"><span class="side-nav-sub-num">02</span>Neden Önemli?</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-nav-group" data-index="2">
+      <a href="#about" class="side-nav-link" data-section="about" data-index="2">Ben Kimim?</a>
+      <div class="side-nav-sub">
+        <div class="side-nav-sub-inner">
+          <span class="side-nav-rail"></span>
+          <div class="side-nav-sub-list">
+            <a href="#aboutIntro" class="side-nav-sub-link"><span class="side-nav-sub-num">01</span>Hakkımda</a>
+            <a href="#expertise" class="side-nav-sub-link"><span class="side-nav-sub-num">02</span>Uzmanlık Alanları</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-nav-group" data-index="3">
+      <a href="#services" class="side-nav-link" data-section="services" data-index="3">Hizmetler</a>
+      <div class="side-nav-sub">
+        <div class="side-nav-sub-inner">
+          <span class="side-nav-rail"></span>
+          <div class="side-nav-sub-list">
+            <a href="#packages" class="side-nav-sub-link"><span class="side-nav-sub-num">01</span>Paketler</a>
+            <a href="#process" class="side-nav-sub-link"><span class="side-nav-sub-num">02</span>Süreç</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-nav-group" data-index="4">
+      <a href="#faq" class="side-nav-link" data-section="faq" data-index="4">SSS</a>
+      <div class="side-nav-sub">
+        <div class="side-nav-sub-inner">
+          <span class="side-nav-rail"></span>
+          <div class="side-nav-sub-list is-bare"></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- 1. Hero Section (Scroll-Driven Reveal Sequence) -->
+    <section class="hero-scroll-track" id="heroTrack">
+      <div class="hero-sticky-stage" id="heroSticky">
+
+        <!-- Full-bleed scroll-scrubbed video, fills the entire stage -->
+        <div class="hero-video-bg">
+          <video
+            id="heroFounderVideo"
+            poster="assets/images/hero-poster.jpg"
+            muted
+            playsinline
+            preload="auto"
+            aria-hidden="true"
+          >
+            <source src="assets/videos/hero.webm" type="video/webm">
+            <source src="assets/videos/hero.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <!-- Scrim: keeps the caption readable regardless of what the footage is doing underneath -->
+        <div class="hero-scrim"></div>
+        <div class="hero-backdrop-grain"></div>
+
+        <!-- X-Formation Platform Badges, framed in the upper portion of the
+             stage so they never overlap him or the caption text below.
+             Amazon and TikTok Shop use reversed (light-on-dark) variants —
+             their standard logos are ~80% near-black pixels and would be
+             invisible on the dark chip. Walmart and Shopify are already
+             light enough to use as supplied. -->
+        <div class="platform-x-formation" id="platformX">
+          <div class="x-badge badge-tl" title="Amazon Seller Central Destekleniyor">
+            <img src="assets/logos/amazon-rev.png" alt="Amazon" class="x-badge-logo">
+          </div>
+
+          <div class="x-badge badge-tr" title="Walmart Marketplace Destekleniyor">
+            <img src="assets/logos/walmart.png" alt="Walmart" class="x-badge-logo">
+          </div>
+
+          <div class="x-badge badge-bl" title="TikTok Shop Destekleniyor">
+            <img src="assets/logos/tiktok-shop-rev.png" alt="TikTok Shop" class="x-badge-logo">
+          </div>
+
+          <div class="x-badge badge-br" title="Shopify Destekleniyor">
+            <img src="assets/logos/shopify.png" alt="Shopify" class="x-badge-logo">
+          </div>
+        </div>
+
+        <!-- Overlay content: caption block bottom-left -->
+        <div class="container hero-container">
+
+          <div class="hero-beats-wrapper">
+
+            <div class="hero-beat beat-1 active" id="beat1">
+              <h1 class="hero-question">Siparişleriniz büyüyor. Peki ya kontrolünüz?</h1>
+            </div>
+
+            <div class="hero-beat beat-2" id="beat2">
+              <h2 class="hero-question">Müşteri mesajları, kargo takibi — gününüzü kim yönetiyor?</h2>
+            </div>
+
+            <div class="hero-beat beat-3" id="beat3">
+              <h2 class="hero-question">Dil bilmemek bir engel değil, biz yanınızdayız!</h2>
+            </div>
+
+            <div class="hero-beat beat-4 beat-resolution" id="beat4">
+              <div class="resolution-content">
+                <h2 class="resolution-title">Yılmaz VA için hepsi çocuk oyuncağı. <span class="text-brass">Gelin, birlikte büyüyelim!</span></h2>
+                <p class="resolution-sub">Amazon, Walmart, Etsy, TikTok Shop ve Shopify operasyonlarınızı saat gibi kusursuz işletin. Karmaşayı bize devredin, siz markanızı büyütmeye odaklanın.</p>
+                <div class="hero-cta-group">
+                  <a href="#booking" class="btn btn-brass modal-trigger" data-modal="bookingModal">
+                    <span>30 Dk Ücretsiz Keşif Görüşmesi</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  </a>
+                  <a href="#services" class="btn btn-outline">Paketleri İncele</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Scroll Indicator Bar -->
+        <div class="scroll-progress-container">
+          <div class="scroll-progress-bar" id="heroProgressBar"></div>
+          <div class="scroll-instruction">
+            <span class="scroll-arrow">↓</span>
+            <span>Aşağı kaydırarak adımları keşfedin</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 8. Final CTA & Interactive Booking Section -->
+    <section class="booking-section" id="booking">
+      <div class="container">
+        <div class="booking-card-wrap">
+          <div class="booking-header">
+            <span class="mono-badge">DOĞRUDAN İLETİŞİM</span>
+            <h2 class="booking-title">Operasyonunuzu Rahatlatmaya Bugün Başlayalım</h2>
+            <p class="booking-desc">30 dakikalık ücretsiz strateji görüşmesinde mevcut mağazalarınızı analiz edelim, size en uygun operasyonel modeli birlikte çizelim.</p>
+          </div>
+
+          <form class="booking-form" id="bookingForm" onsubmit="event.preventDefault(); window.handleBookingSubmit(event);">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="clientName">Adınız Soyadınız *</label>
+                <input type="text" id="clientName" name="name" required placeholder="Örn: Ahmet Yılmaz">
+              </div>
+
+              <div class="form-group">
+                <label for="clientEmail">E-Posta Adresiniz *</label>
+                <input type="email" id="clientEmail" name="email" required placeholder="ornek@markaniz.com">
+              </div>
+
+              <div class="form-group">
+                <label for="clientPhone">Telefon / WhatsApp No *</label>
+                <input type="tel" id="clientPhone" name="phone" required placeholder="+90 5XX XXX XX XX">
+              </div>
+
+              <div class="form-group">
+                <label for="clientPlan">İlgilendiğiniz Hizmet Paketi</label>
+                <select id="clientPlan" name="plan">
+                  <option value="growth" selected>Growth (Önerilen - Tüm Platformlar)</option>
+                  <option value="foundation">Foundation (Tek Pazar Yeri)</option>
+                  <option value="liaison">Liaison (Marka & Tedarikçi Görüşmeleri)</option>
+                  <option value="custom">Custom (Görüşmede Belirleyelim)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Platform Checkboxes -->
+            <div class="form-group full-width">
+              <label class="checkbox-label-title">Aktif Olduğunuz Pazar Yerleri:</label>
+              <div class="checkboxes-grid">
+                <label class="custom-checkbox">
+                  <input type="checkbox" name="platforms" value="Amazon" checked>
+                  <span class="checkbox-box"></span>
+                  <span>Amazon (US/EU)</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" name="platforms" value="Walmart">
+                  <span class="checkbox-box"></span>
+                  <span>Walmart</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" name="platforms" value="TikTok Shop">
+                  <span class="checkbox-box"></span>
+                  <span>TikTok Shop</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" name="platforms" value="Shopify">
+                  <span class="checkbox-box"></span>
+                  <span>Shopify / DTC</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" name="platforms" value="Etsy">
+                  <span class="checkbox-box"></span>
+                  <span>Etsy</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="clientNote">Mağazanız ve Karşılaştığınız Zorluklar Hakkında Kısa Not</label>
+              <textarea id="clientNote" name="note" rows="3" placeholder="Örn: Günlük 80+ siparişimiz var, müşteri iadeleri ve tedarikçi yazışmaları çok vaktimi alıyor..."></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-brass btn-lg submit-btn">
+                <span>Ücretsiz Keşif Görüşmesi Talep Et</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+              <span class="form-secure-note">🔒 Bilgileriniz gizli tutulur, spam gönderilmez.</span>
+            </div>
+
+            <div class="form-success-message" id="formSuccessMessage">
+              <div class="success-icon">✓</div>
+              <h4>Talebiniz Başarıyla Alındı!</h4>
+              <p>En geç 24 saat içinde WhatsApp veya e-posta üzerinden sizinle iletişime geçerek görüşme takvimini netleştireceğiz.</p>
+            </div>
+          </form>
+
+          <div class="booking-why" id="bookingWhy">
+            <h3 class="booking-why-title">Bu Görüşme Neden Önemli?</h3>
+            <div class="booking-why-grid">
+              <div class="booking-why-item">
+                <strong>Satış konuşması değil</strong>
+                <p>Teklif dinlemeyeceksiniz. Mevcut durumunuzu birlikte değerlendirip, gerçekten uygunsak devam ediyoruz.</p>
+              </div>
+              <div class="booking-why-item">
+                <strong>Net bir yol haritasıyla ayrılırsınız</strong>
+                <p>Uygun olmasak bile, operasyonunuzda nereye odaklanmanız gerektiğine dair somut bir görüşle çıkarsınız.</p>
+              </div>
+              <div class="booking-why-item">
+                <strong>Yükümlülük yok</strong>
+                <p>Görüşme sonunda "şu an değil" demek tamamen kabul edilebilir bir sonuçtur — baskı hissetmezsiniz.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- 6. About / Founder Section -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-grid" id="aboutIntro">
+          
+          <div class="about-visual">
+            <div class="about-image-frame">
+              <img src="assets/images/founder.jpg" alt="Yılmaz - E-Ticaret Operasyon Ortağı" class="about-img">
+              <div class="about-badge">
+                <span class="about-badge-num">3+</span>
+                <span class="about-badge-text">Yıllık Tecrübe // US & EU</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="section-eyebrow">HAKKIMDA</span>
+            <h2 class="about-title">"Başarı Vaat Eden Bir Guru Değil, İşinizi Sırtlayan Operasyon Ortağınızım."</h2>
+            
+            <div class="about-body">
+              <p>E-ticaret dünyasında herkes "nasıl zengin olunacağını" anlatan kurslar satıyor. Ancak asıl mesele satış başladıktan sonra ortaya çıkan <strong>operasyonel yükü</strong> sırtlayabilmektir.</p>
+              <p>Son 3 yıldır ABD ve Avrupa pazarlarında Amazon, Walmart, Etsy, TikTok Shop ve Shopify üzerinden satış yapan Türk girişimcilerin ve markaların arka planındaki operasyonel çarkları yönetiyorum — Wholesale, Private Label, Dropshipping veya Arbitraj, hangi modelde çalışıyor olursanız olun.</p>
+              <p>Amacım; siz yeni ürünler ararken, tedarikçilerle anlaşırken veya reklam kampanyalarınızı optimize ederken, operasyonunuzun saat gibi hatasız işlemesini sağlamaktır — işinizmiş gibi sahiplenerek.</p>
+            </div>
+
+            <div class="founder-values-grid">
+              <div class="value-item">
+                <img src="assets/icons/lang.png" alt="" aria-hidden="true" class="value-icon">
+                <div class="value-info">
+                  <strong>Anadil Seviyesi İngilizce</strong>
+                  <span>Sektöre has jargonla, tecrübeye dayalı iletişim becerisiyle sizin sesiniz olabilirim.</span>
+                </div>
+              </div>
+              <div class="value-item">
+                <img src="assets/icons/ai.png" alt="" aria-hidden="true" class="value-icon">
+                <div class="value-info">
+                  <strong>AI Araçları Uzmanı</strong>
+                  <span>Çeşitli yapay zeka araçları kullanarak en verimli şekilde içerik, görsel ve video üretimi.</span>
+                </div>
+              </div>
+              <div class="value-item">
+                <img src="assets/icons/precision.png" alt="" aria-hidden="true" class="value-icon">
+                <div class="value-info">
+                  <strong>Hassasiyet & Disiplin</strong>
+                  <span>Milisaniyelik kargo takibi ve hatasız vaka yönetimi.</span>
+                </div>
+              </div>
+              <div class="value-item">
+                <img src="assets/icons/security.png" alt="" aria-hidden="true" class="value-icon">
+                <div class="value-info">
+                  <strong>%100 Hesap Güvenliği</strong>
+                  <span>Sadece alt kullanıcı yetkilendirmesi, sıfır risk.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-cta-row">
+              <a href="#booking" class="btn btn-brass modal-trigger" data-modal="bookingModal">Tanışma Görüşmesi Ayarla</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Uzmanlık Alanları (moved here from the old standalone trust bar) -->
+        <div class="trust-bar-inner" id="expertise">
+          <p class="expertise-bridge">İşte bu yaklaşımı bugüne kadar hangi platformlarda ve nasıl bir sonuçla uyguladığım:</p>
+          <div class="trust-heading">
+            <span class="mono-badge">UZMANLIK ALANLARI</span>
+            <p class="trust-title">Global Pazar Yerlerinde Kesintisiz Entegrasyon</p>
+          </div>
+          <div class="trust-logos-grid">
+            <div class="trust-logo-card">
+              <img src="assets/logos/amazon.png" alt="Amazon" class="trust-logo-img">
+              <span class="trust-platform-sub">Seller Central / FBA & FBM</span>
+            </div>
+            <div class="trust-logo-card">
+              <img src="assets/logos/walmart.png" alt="Walmart" class="trust-logo-img">
+              <span class="trust-platform-sub">Marketplace Seller Center</span>
+            </div>
+            <div class="trust-logo-card">
+              <img src="assets/logos/tiktok-shop.png" alt="TikTok Shop" class="trust-logo-img trust-logo-img-tall">
+              <span class="trust-platform-sub">Creator & Seller Center</span>
+            </div>
+            <div class="trust-logo-card">
+              <img src="assets/logos/shopify-dark.png" alt="Shopify" class="trust-logo-img">
+              <span class="trust-platform-sub">DTC & Multi-Channel Ops</span>
+            </div>
+            <div class="trust-logo-card">
+              <img src="assets/logos/etsy.png" alt="Etsy" class="trust-logo-img">
+              <span class="trust-platform-sub">Handmade & Vintage Seller Ops</span>
+            </div>
+          </div>
+
+          <!-- Key Metrics -->
+          <div class="metrics-row">
+            <div class="metric-item">
+              <span class="metric-num">3+</span>
+              <span class="metric-label">Yıl ABD & AB Pazar Deneyimi</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-num">200+</span>
+              <span class="metric-label">Yönetilen Sipariş & Vaka Akışı</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-num">5.000+</span>
+              <span class="metric-label">Marka, Tedarikçi & Lojistik Görüşmesi</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-num">24h</span>
+              <span class="metric-label">İçinde Hızlı Entegrasyon</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 4. Services Section -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-eyebrow">HİZMET PAKETLERİ</span>
+          <h2 class="section-title">İhtiyacınıza Uygun Ölçeklenebilir Operasyon Desteği</h2>
+          <p class="section-desc">Sabit ve net kapsam. Gizli maliyet yok, bağlayıcı uzun sözleşmeler yok. FBA, Private Label, Dropshipping veya Arbitraj — hangi modelde satış yaparsanız yapın, size uygun bir kapsam var.</p>
+          <!-- Capacity notice: edit the number in .capacity-count to match your
+               real availability, or reword if you'd rather not state a figure. -->
+          <div class="capacity-notice">
+            <span class="capacity-dot"></span>
+            <span>Her müşteriye hak ettiği zamanı ayırabilmek için aynı anda sınırlı sayıda işletmeyle çalışıyorum — <strong class="capacity-count">şu anda 2 kontenjan açık</strong>.</span>
+          </div>
+        </div>
+
+        <div class="pricing-cards-grid" id="packages">
+
+          <!-- Plan 1: Foundation -->
+          <div class="service-card plan-foundation">
+            <div class="card-header-block">
+              <span class="plan-level">TEK PLATFORM</span>
+              <h3 class="plan-name">Foundation</h3>
+              <p class="plan-summary">Seçtiğiniz tek pazar yerinde operasyonu uçtan uca ben yürütüyorum, işiniz kendi işimmiş gibi.</p>
+            </div>
+
+            <div class="plan-price-block">
+              <span class="price-amount">$850<span class="price-period">/ay</span></span>
+              <span class="price-note">Tek Pazar Yeri — Amazon, Walmart, Etsy, TikTok Shop veya Shopify</span>
+            </div>
+
+            <ul class="plan-features">
+              <li><span class="check-icon">✓</span> Sipariş ve kargo takibi</li>
+              <li><span class="check-icon">✓</span> Reklam yönetimi ve optimizasyonu</li>
+              <li><span class="check-icon">✓</span> AI destekli içerik ve ürün listesi güncellemeleri</li>
+              <li><span class="check-icon">✓</span> Gelen marka/tedarikçi iletişimlerinin yönetimi</li>
+              <li><span class="check-icon">✓</span> Haftalık ilerleme ve büyüme raporu</li>
+            </ul>
+
+            <div class="card-footer-block">
+              <a href="#booking" class="btn btn-block btn-outline modal-trigger" data-modal="bookingModal" data-plan="Foundation">Paketi Seç & Görüş</a>
+            </div>
+          </div>
+
+          <!-- Plan 2: Growth (Recommended) -->
+          <div class="service-card plan-growth featured-card">
+            <div class="featured-ribbon">EN ÇOK TERCİH EDİLEN</div>
+            <div class="card-header-block">
+              <span class="plan-level text-brass">TÜM PLATFORMLAR</span>
+              <h3 class="plan-name">Growth</h3>
+              <p class="plan-summary">Foundation'ın sunduğu her şey, işletmenizin aktif olduğu tüm pazar yerlerinde — tek operasyon ortağı.</p>
+            </div>
+
+            <div class="plan-price-block">
+              <span class="price-amount text-brass">$1600<span class="price-period">/ay</span></span>
+              <span class="price-note">Amazon + Walmart + Etsy + TikTok Shop + Shopify</span>
+            </div>
+
+            <ul class="plan-features">
+              <li><span class="check-icon brass">✓</span> <strong>Foundation'daki her hizmet</strong>, tüm aktif platformlarda</li>
+              <li><span class="check-icon brass">✓</span> Platformlar arası tutarlı envanter ve marka stratejisi</li>
+              <li><span class="check-icon brass">✓</span> Haftalık, platform bazlı karşılaştırmalı rapor</li>
+              <li><span class="check-icon brass">✓</span> Öncelikli yanıt süresi ve doğrudan iletişim hattı</li>
+            </ul>
+
+            <div class="card-footer-block">
+              <a href="#booking" class="btn btn-block btn-brass modal-trigger" data-modal="bookingModal" data-plan="Growth">Growth ile Başla</a>
+            </div>
+          </div>
+
+          <!-- Plan 3: Liaison -->
+          <div class="service-card plan-liaison">
+            <div class="card-header-block">
+              <span class="plan-level">MARKA & TEDARİKÇİ GÖRÜŞMELERİ</span>
+              <h3 class="plan-name">Liaison</h3>
+              <p class="plan-summary">Foundation'daki "marka ilişkileri" size gelen talepleri karşılar. Liaison farklı — sizin ulaşmak istediğiniz markaları veya tedarikçileri ben arıyorum, sizi en iyi şekilde temsil ediyorum.</p>
+            </div>
+
+            <div class="plan-price-block">
+              <span class="price-amount">$250<span class="price-period">/ay</span></span>
+              <span class="price-note">Foundation veya Growth'a ek olarak da alınabilir</span>
+            </div>
+
+            <ul class="plan-features">
+              <li><span class="check-icon">✓</span> Haftada 2 saate kadar görüşme ve arama</li>
+              <li><span class="check-icon">✓</span> Online marka/tedarikçi toplantılarına katılım</li>
+              <li><span class="check-icon">✓</span> Native seviyede İngilizce ile temsil</li>
+              <li><span class="check-icon">✓</span> Görüşme sonrası takip ve raporlama</li>
+            </ul>
+
+            <div class="card-footer-block">
+              <a href="#booking" class="btn btn-block btn-outline modal-trigger" data-modal="bookingModal" data-plan="Liaison">Liaison'ı Ekle</a>
+            </div>
+          </div>
+
+          <!-- Plan 4: Custom -->
+          <div class="service-card plan-custom">
+            <div class="card-header-block">
+              <span class="plan-level">SİZE ÖZEL KAPSAM</span>
+              <h3 class="plan-name">Custom</h3>
+              <p class="plan-summary">Dropshipping'de tedarik ağı ve sipariş karşılama takibi, Arbitraj'da hesap sağlığı yönetimi — her işletme aynı kalıba girmez, ihtiyacınızı birlikte tanımlayalım.</p>
+            </div>
+
+            <div class="plan-price-block">
+              <span class="price-custom">Görüşmede Belirlenir</span>
+              <span class="price-note">Dropshipping, Arbitraj ve standart kalıplara uymayanlar için</span>
+            </div>
+
+            <ul class="plan-features">
+              <li><span class="check-icon">✓</span> Sipariş karşılama ve tedarikçi ağı desteği</li>
+              <li><span class="check-icon">✓</span> Hesap sağlığı ve vaka yönetimi</li>
+              <li><span class="check-icon">✓</span> Talep üzerine hedefli marka/tedarikçi araştırma raporu</li>
+            </ul>
+
+            <div class="card-footer-block">
+              <a href="#booking" class="btn btn-block btn-outline modal-trigger" data-modal="bookingModal" data-plan="Custom">Kapsamı Birlikte Belirleyelim</a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="addon-divider" aria-hidden="true">
+          <span class="addon-divider-icon">+</span>
+        </div>
+
+        <div class="addon-card">
+          <div class="addon-card-header">
+            <span class="plan-level">EKSTRA HİZMET — TEK SEFERLİK</span>
+            <h3 class="addon-title">Hedef Araştırması</h3>
+            <span class="addon-price">$450</span>
+          </div>
+          <p class="addon-desc">Wholesale modeliyle çalışıyorsanız, işinize uygun ve onay alma ihtimali yüksek marka hedeflerini araştırıp size raporluyorum. Private Label yapıyorsanız, pazar verisi ve rakip analiziyle potansiyel kazançlı ürün fırsatlarını belirliyorum. Yukarıdaki paketlerden hangisini seçerseniz seçin, isteğe bağlı olarak ekleyebilirsiniz.</p>
+          <div class="addon-features">
+            <span><span class="check-icon">✓</span> Wholesale: 8–10 hedef marka + iletişim stratejisi raporu</span>
+            <span><span class="check-icon">✓</span> Private Label: 5–8 potansiyel ürün fırsatı + pazar verisi özeti</span>
+            <span><span class="check-icon">✓</span> Teslim süresi: 5–7 iş günü</span>
+          </div>
+          <p class="addon-note">Bu bir araştırma ve raporlama hizmetidir — marka onayı veya satış garantisi içermez. Hedefler belirlendikten sonra görüşmeleri Liaison paketiyle yürütebilirsiniz.</p>
+        </div>
+
+        <p class="services-ai-note">Tüm paketlerde: yapay zeka araçlarıyla hızlandırılmış içerik, görsel ve video üretimi dahildir.</p>
+
+      </div>
+    </section>
+    <!-- 5. Process Section -->
+    <section class="process-section" id="process" data-theme="dark">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">ÇALIŞMA SÜRECİ</span>
+          <h2 class="section-title">5 Adımda Saat Gibi İşleyen Bir Operasyona Geçiş</h2>
+          <p class="section-desc">Karmaşık eğitim süreçleri veya haftalar süren entegrasyonlar yok. Sistemli ve kontrollü devir teslim.</p>
+        </div>
+
+        <div class="process-timeline">
+          
+          <!-- Step 1 -->
+          <div class="process-step">
+            <div class="step-marker">
+              <span class="step-num">01</span>
+              <div class="step-line"></div>
+            </div>
+            <div class="step-card">
+              <span class="step-tag">30 DAKİKA</span>
+              <h3 class="step-title">Keşif & İhtiyaç Analizi</h3>
+              <p class="step-text">Mevcut mağazalarınızın hacmini, kullandığınız yazılımları (Sellerboard, Helium10, ShipStation vb.) ve en çok zamanınızı çalan darboğazları netleştiriyoruz.</p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="process-step">
+            <div class="step-marker">
+              <span class="step-num">02</span>
+              <div class="step-line"></div>
+            </div>
+            <div class="step-card">
+              <span class="step-tag">24-48 SAAT</span>
+              <h3 class="step-title">Güvenli Yetkilendirme & SOP Oluşturma</h3>
+              <p class="step-text">Amazon User Permissions / Walmart User Management üzerinden kısıtlı alt kullanıcı yetkileri tanımlanır. Mağazanıza özel standart operasyon prosedürleri (SOP) hazırlanır.</p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="process-step">
+            <div class="step-marker">
+              <span class="step-num">03</span>
+              <div class="step-line"></div>
+            </div>
+            <div class="step-card">
+              <span class="step-tag">GÜNLÜK İCRAAT</span>
+              <h3 class="step-title">Kesintisiz Günlük Operasyon</h3>
+              <p class="step-text">Sipariş akışı, iadeler, müşteri mesajları ve marka yazışmaları her gün belirlenen saat diliminde eksiksiz yerine getirilir. Hesap sağlığınız sürekli gözetim altında tutulur.</p>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="process-step">
+            <div class="step-marker">
+              <span class="step-num">04</span>
+              <div class="step-line"></div>
+            </div>
+            <div class="step-card">
+              <span class="step-tag">YAPAY ZEKA DESTEKLİ</span>
+              <h3 class="step-title">İçerik & Görsel Üretimi</h3>
+              <p class="step-text">Ürün görselleri, reklam kreatifleri, listing metinleri ve kısa video içerikleri güncel yapay zeka araçlarıyla hızlı ve profesyonel kalitede hazırlanır; yayına alınmadan önce benim onayımdan geçer.</p>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="process-step">
+            <div class="step-marker">
+              <span class="step-num">05</span>
+              <div class="step-line"></div>
+            </div>
+            <div class="step-card">
+              <span class="step-tag">HAFTALIK</span>
+              <h3 class="step-title">Şeffaf Raporlama & Optimizasyon</h3>
+              <p class="step-text">Her hafta tamamlanan görevler, çözülen vakalar, müşteri memnuniyeti oranı ve operasyonel verimlilik raporu tarafınıza iletilir.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- 7. FAQ Section -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-eyebrow">SIKÇA SORULAN SORULAR</span>
+          <h2 class="section-title">Aklınıza Takılan Her Şey</h2>
+          <p class="section-desc">Hesap güvenliğinden çalışma modeline kadar şeffaf ve net yanıtlar.</p>
+        </div>
+
+        <div class="faq-accordion" id="faqAccordion">
+          
+          <!-- FAQ 1 -->
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Mağaza hesaplarımın güvenliğini nasıl sağlıyorsunuz?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Kesinlikle ana hesap şifrenizi veya e-posta bilgilerinizi talep etmiyorum. Hangi platformda çalışıyorsak çalışalım — Amazon Seller Central, Walmart Seller Center, Etsy, Shopify veya TikTok Shop Seller Center — her birinin sunduğu kısıtlı yetkili kullanıcı (alt kullanıcı / staff hesabı) sistemiyle yalnızca gerekli operasyonel alanlara (Sipariş Yönetimi, Müşteri Mesajları, İadeler) erişim sağlanır. Ödeme bilgileri ve hassas banka alanlarına hiçbir erişimimiz bulunmaz.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Sadece belirli bir iş modeliyle mi çalışıyorsunuz?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Hayır. Wholesale, Private Label, Dropshipping veya Arbitraj — hangi modelde satış yapıyor olursanız olun sizinle çalışabilirim. Foundation ve Growth paketleri operasyonun temelini kapsar; Wholesale ve Private Label'da marka/tedarikçi ilişkileri Liaison ile güçlendirilir, Dropshipping ve Arbitraj'a özgü ihtiyaçlar (tedarik ağı, hesap sağlığı yönetimi gibi) ise Custom kapsamında birlikte netleştirilir.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Hangi saat dilimlerinde ve pazarlarda aktif destek veriyorsunuz?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Başta ABD (EST / PST) ve Avrupa (CET / GMT) olmak üzere Türkiye saatiyle (TRT) koordineli esnek operasyon saatlerinde çalışıyoruz. Müşteri mesajlarının yanıtlanma süreleri (SLA) ve sipariş onaylama pencereleri pazar yeri kurallarına göre optimize edilir.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Müşteri ve marka yazışmalarında İngilizce seviyeniz nedir?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>İleri seviyede akıcı profesyonel iş İngilizcesi ile çalışıyorum. Gerek zorlu müşteri şikayetlerinin yatıştırılmasında gerekse ABD/Avrupa merkezli yetkili distribütör ve marka sahipleriyle yapılan B2B tedarik yazışmalarında kurumsal ve etkili bir iletişim dili kullanılır.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 4b -->
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>İçerik ve görsel üretiminde yapay zeka araçlarını nasıl kullanıyorsunuz?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Güncel yapay zeka araçlarını aktif olarak kullanıyorum — ürün görselleri, reklam kreatifleri, listing metinleri ve kısa video içerikleri gibi çıktıları harici bir tasarımcı veya video ekibine ihtiyaç duymadan, hızlı ve profesyonel kalitede üretebiliyorum. Bu sayede hem maliyet avantajı sağlıyorum hem de içerik takviminizi aksatmadan ilerliyoruz — her çıktı yine benim kontrolümden ve onayımdan geçiyor.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Sürece başlamak ne kadar sürer?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>30 dakikalık ücretsiz keşif görüşmemizin ardından ihtiyaçlarınızı netleştirip alt kullanıcı yetkilendirmelerini tamamlıyoruz. Genellikle <strong>24 ila 48 saat içinde</strong> operasyonunuzu tam devralmış ve ilk görevleri icra etmeye başlamış oluyoruz.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Uzun vadeli sözleşme veya bağlayıcılık var mı?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Hayır. Hizmetimiz aylık bazda yenilenir. İstediğiniz an paket değişikliği yapabilir veya bir sonraki ay için çalışmayı durdurabilirsiniz. Karşılıklı memnuniyet ve güvene dayalı, şeffaf bir ortaklık modelini benimsiyoruz.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <div class="brand-logo footer-logo">
+          <img src="assets/logos/yilmazva-mark-white.png" alt="" aria-hidden="true" class="logo-mark">
+          <span class="logo-mono">YILMAZ VA</span>
+        </div>
+        <p class="footer-tagline">Türk e-ticaret satıcıları için ABD ve Avrupa pazarlarında hassas, güvenilir ve sakin operasyon ortaklığı.</p>
+        <div class="footer-timezone">
+          <span class="time-badge">EST • GMT • TRT</span>
+          <span>Saat Dilimlerine Uyumlu Operasyon</span>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 class="footer-col-title">Hızlı Gezinti</h4>
+        <ul class="footer-links">
+          <li><a href="#heroTrack">Giriş</a></li>
+          <li><a href="#booking">Benimle Görüş</a></li>
+          <li><a href="#services">Hizmet Paketleri</a></li>
+          <li><a href="#process">Çalışma Süreci</a></li>
+          <li><a href="#about">Hakkımda</a></li>
+          <li><a href="#faq">Sıkça Sorulan Sorular</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-col">
+        <h4 class="footer-col-title">Doğrudan İletişim</h4>
+        <p class="footer-contact-desc">Tüm görüşme ve teklif talepleri keşif formu üzerinden planlanmaktadır.</p>
+        <a href="#booking" class="btn btn-sm btn-brass footer-cta modal-trigger" data-modal="bookingModal">Randevu Al</a>
+        <div class="footer-direct-links">
+          <span class="footer-direct-item">📧 contact@yilmazva.com</span>
+          <span class="footer-direct-item">📍 Ankara / Remote Global Ops</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="copyright">© 2026 Yılmaz VA. Tüm hakları saklıdır. Amazon, Walmart, Etsy, TikTok Shop ve Shopify ilgili şirketlerin tescilli markalarıdır.</p>
+        <p class="footer-motto">Guru Hype Yok — Saat Gibi İşleyen Operasyon Var.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true" role="dialog">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Kapat">✕</button>
+      <div class="modal-header">
+        <span class="mono-badge">30 DK STRATEJİ GÖRÜŞMESİ</span>
+        <h3 class="modal-title">Operasyonunuzu Birlikte İnceleyelim</h3>
+        <p class="modal-sub">Aşağıdaki formu doldurun, 24 saat içinde size takvim daveti ve WhatsApp üzerinden dönüş sağlayalım.</p>
+      </div>
+      <div class="modal-body">
+        <form class="modal-quick-form" id="modalQuickForm" onsubmit="event.preventDefault(); window.handleModalSubmit(event);">
+          <div class="form-group">
+            <label for="mName">Adınız Soyadınız *</label>
+            <input type="text" id="mName" required placeholder="Adınız Soyadınız">
+          </div>
+          <div class="form-group">
+            <label for="mContact">Telefon / WhatsApp No *</label>
+            <input type="tel" id="mContact" required placeholder="+90 5XX XXX XX XX">
+          </div>
+          <div class="form-group">
+            <label for="mEmail">E-Posta Adresiniz *</label>
+            <input type="email" id="mEmail" required placeholder="ornek@sirket.com">
+          </div>
+          <div class="form-group">
+            <label for="mSelectedPlan">İlgilenilen Paket</label>
+            <select id="mSelectedPlan">
+              <option value="Growth (Önerilen)">Growth (Önerilen - Tüm Platformlar)</option>
+              <option value="Foundation">Foundation (Tek Pazar Yeri)</option>
+              <option value="Liaison">Liaison (Marka & Tedarikçi Görüşmeleri)</option>
+              <option value="Custom">Custom (Görüşmede Belirleyelim)</option>
+              <option value="Keşif Görüşmesi">Sadece Bilgi Almak İstiyorum</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-brass btn-block modal-submit-btn">
+            <span>Randevu Talebi Gönder</span>
+          </button>
+          <div class="modal-success-msg" id="modalSuccessMsg">
+            <div class="success-icon">✓</div>
+            <p>Talebiniz ulaştı! En kısa sürede sizinle iletişime geçeceğim.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
